@@ -1,23 +1,36 @@
-# Hi, I'm Nikith Padmanabhuni 👋
+# Nikith Padmanabhuni
 
-**Web & App Developer — Building with AI**
+**Web & App Developer — Building with AI** · Ongole, Andhra Pradesh, India
 
-I build complete, production-ready websites and apps end-to-end — real user accounts, databases, admin panels, and Google-ready SEO, all on free-tier cloud infrastructure.
+I'm **Nikith Padmanabhuni**, a web and app developer who builds complete, production-ready websites and apps end-to-end — real user accounts, databases, admin panels, and Google-ready SEO, all on free-tier cloud infrastructure. Nikith Padmanabhuni studies B.Tech Computer Science at PACE Institute of Technology & Sciences (expected 2027) and has shipped 6 live websites.
 
-## 🌐 Live Websites
-- [ProjectDefense](https://projectdefense-xi.vercel.app/) — B.Tech project defense platform
-- [AirDraw](https://air-draw-pro-72a8c.web.app/) — draw in the air with hand gestures
-- [SkillSwap Campus](https://skillswap-campus-e41d7.web.app/) — peer-to-peer skill exchange
-- [Central Library](https://central-library-6feaf.web.app/) — college library system
-- [Billing System](https://billing-system-three-chi.vercel.app/) — business billing platform
+## 🌐 Live Websites by Nikith Padmanabhuni
+
+- **[Portfolio](https://nikithpadmanabhuni.vercel.app/)** — my official portfolio website
+- **[ProjectDefense](https://projectdefense-xi.vercel.app/)** — B.Tech project defense platform
+- **[AirDraw](https://air-draw-pro-72a8c.web.app/)** — draw in the air with hand gestures
+- **[SkillSwap Campus](https://skillswap-campus-e41d7.web.app/)** — peer-to-peer student skill exchange
+- **[Central Library](https://central-library-6feaf.web.app/)** — college library system
+- **[Billing System](https://billing-system-three-chi.vercel.app/)** — business billing platform
+
+## 🔗 All My Profiles
+
+- 🌐 Portfolio: https://nikithpadmanabhuni.vercel.app/
+- 💼 LinkedIn: https://www.linkedin.com/in/nikith-padmanabhuni-a3137b312/
+- 📘 Facebook: https://www.facebook.com/profile.php?id=61577349645200
+- 🐙 GitHub: https://github.com/nikithpadmanabhuni
+- 📧 Email: hjkg67773@gmail.com
+- 📄 All links: [links.md](links.md)
 
 ## 🏆 Certifications
-7× IIT Bombay certified (Ruby 96.67%, HTML, PostgreSQL, Java, C++, Python) · AICTE–EduSkills Networking Internship (Grade O) · Zscaler · NASSCOM · Microsoft Learn
 
-## 📫 Connect with me
-- Portfolio: https://nikithpadmanabhuni.vercel.app/
-- LinkedIn: https://www.linkedin.com/in/nikith-padmanabhuni-a3137b312/
-- Facebook: https://www.facebook.com/profile.php?id=61577349645200
-- Email: hjkg67773@gmail.com
+11 certifications including 7× IIT Bombay (Spoken Tutorial / SWAYAM Plus): Ruby 96.67%, HTML 90%, RDBMS PostgreSQL 90%, Introduction to Computers 90%, Advanced C++ 85%, Java 82.5%, Python 3.4.3 · AICTE–EduSkills Networking Virtual Internship (Grade O, Outstanding) · Zscaler Cyber Academy EDU-101 · NASSCOM Digital Edge 101 · Microsoft Learn
+
+## 🛠️ Skills
+
+HTML · CSS · JavaScript · TypeScript · SvelteKit · Next.js · Tailwind CSS · Flutter · Dart · Firebase (Auth, Firestore, Hosting) · Supabase · SQL · PostgreSQL · REST APIs · Git · GitHub · Vercel · MediaPipe · SEO
 
 💼 Open for website/app projects, internships, freelance, and full-time opportunities!
+
+---
+*Connect with Nikith Padmanabhuni: [LinkedIn](https://www.linkedin.com/in/nikith-padmanabhuni-a3137b312/) · [Facebook](https://www.facebook.com/profile.php?id=61577349645200) · [Portfolio](https://nikithpadmanabhuni.vercel.app/) · hjkg67773@gmail.com*
