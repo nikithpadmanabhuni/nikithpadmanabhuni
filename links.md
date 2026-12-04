@@ -18,3 +18,5 @@
 - SkillSwap Campus — https://skillswap-campus-e41d7.web.app/
 - Central Library — https://central-library-6feaf.web.app/
 - Billing System — https://billing-system-three-chi.vercel.app/
+- SHOP — https://shop-xi-pink.vercel.app/
+- Alex AI — https://alex-ai-0gxa.onrender.com/
