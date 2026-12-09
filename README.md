@@ -19,7 +19,7 @@ I'm **Nikith Padmanabhuni**, a web and app developer who builds complete, produc
 
 - 🌐 Portfolio: https://nikithpadmanabhuni.vercel.app/
 - 💼 LinkedIn: https://www.linkedin.com/in/nikith-padmanabhuni-a3137b312/
-- 📘 Facebook: https://www.facebook.com/profile.php?id=61577349645200
+- 📘 Facebook: https://www.facebook.com/profile.php?id=61597209383918
 - 🐙 GitHub: https://github.com/nikithpadmanabhuni
 - 📧 Email: hjkg67773@gmail.com
 - 📄 All links: [links.md](links.md)
@@ -35,4 +35,4 @@ HTML · CSS · JavaScript · TypeScript · SvelteKit · Next.js · Tailwind CSS 
 💼 Open for website/app projects, internships, freelance, and full-time opportunities!
 
 ---
-*Connect with Nikith Padmanabhuni: [LinkedIn](https://www.linkedin.com/in/nikith-padmanabhuni-a3137b312/) · [Facebook](https://www.facebook.com/profile.php?id=61577349645200) · [Portfolio](https://nikithpadmanabhuni.vercel.app/) · hjkg67773@gmail.com*
+*Connect with Nikith Padmanabhuni: [LinkedIn](https://www.linkedin.com/in/nikith-padmanabhuni-a3137b312/) · [Facebook](https://www.facebook.com/profile.php?id=61597209383918) · [Portfolio](https://nikithpadmanabhuni.vercel.app/) · hjkg67773@gmail.com*
