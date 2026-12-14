@@ -8,7 +8,7 @@ I'm **Nikith Padmanabhuni**, a web and app developer who builds complete, produc
 
 - **[Portfolio](https://nikithpadmanabhuni.vercel.app/)** — my official portfolio website
 - **[ProjectDefense](https://projectdefense-xi.vercel.app/)** — B.Tech project defense platform
-- **[AirDraw](https://air-draw-pro-72a8c.web.app/)** — draw in the air with hand gestures
+- **[AirDraw](https://air-draw-pro-72a8c.web.app/)** — draw in the air with hand gestures — layers, symmetry/kaleidoscope, auto-shapes, GIF export, voice commands
 - **[SkillSwap Campus](https://skillswap-campus-e41d7.web.app/)** — peer-to-peer student skill exchange
 - **[Central Library](https://central-library-6feaf.web.app/)** — college library system
 - **[Billing System](https://billing-system-three-chi.vercel.app/)** — business billing platform
