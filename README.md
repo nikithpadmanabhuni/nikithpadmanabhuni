@@ -15,7 +15,7 @@ I'm **Nikith Padmanabhuni**, a web and app developer who builds complete, produc
 - **[SHOP](https://shop-xi-pink.vercel.app/)** — retail billing & management system (POS, GST receipts, inventory)
 - **[Alex AI](https://alex-ai-0gxa.onrender.com/)** — JARVIS-style personal AI assistant with voice, memory and live web search
 - **[StudyLens](https://study-lens-nikith.vercel.app/)** — free all-in-one study app: camera OCR, spaced-repetition flashcards, quiz generator, planner, focus timer ([source](https://github.com/nikithpadmanabhuni/studylens))
-- **[All Free Things](https://all-free-things-nikith.vercel.app/)** — free courses, free AI websites, student offers, tested links, daily updates ([source](https://github.com/nikithpadmanabhuni/all-free-things))
+- **[All Free Things](https://all-free-things-nikith.vercel.app/)** — 60 tested free links — free courses, free AI websites, student offers, daily updates ([source](https://github.com/nikithpadmanabhuni/all-free-things))
 
 ## 🔗 All My Profiles
 
