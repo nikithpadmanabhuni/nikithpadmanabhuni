@@ -28,7 +28,7 @@ I'm **Nikith Padmanabhuni**, a web and app developer who builds complete, produc
 
 ## 🏆 Certifications
 
-11 certifications including 7× IIT Bombay (Spoken Tutorial / SWAYAM Plus): Ruby 96.67%, HTML 90%, RDBMS PostgreSQL 90%, Introduction to Computers 90%, Advanced C++ 85%, Java 82.5%, Python 3.4.3 · AICTE–EduSkills Networking Virtual Internship (Grade O, Outstanding) · Zscaler Cyber Academy EDU-101 · NASSCOM Digital Edge 101 · Microsoft Learn
+13 certifications including 7× IIT Bombay (Spoken Tutorial / SWAYAM Plus): Ruby 96.67%, HTML 90%, RDBMS PostgreSQL 90%, Introduction to Computers 90%, Advanced C++ 85%, Java 82.5%, Python 3.4.3 · AICTE–EduSkills Networking Virtual Internship (Grade O, Outstanding) · Zscaler Cyber Academy EDU-101 · NPTEL Introduction to Internet of Things · NASSCOM Digital Edge 101 · Microsoft Learn · Adobe Making Accessible Designs
 
 ## 🛠️ Skills
 
