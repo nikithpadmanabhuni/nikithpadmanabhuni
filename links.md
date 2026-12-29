@@ -6,7 +6,7 @@
 
 - 🌐 Portfolio: https://nikithpadmanabhuni.vercel.app/
 - 💼 LinkedIn: https://www.linkedin.com/in/nikith-padmanabhuni-a3137b312/
-- 📘 Facebook: https://www.facebook.com/profile.php?id=61577349645200
+- 📘 Facebook: https://www.facebook.com/profile.php?id=61597209383918
 - 🐙 GitHub: https://github.com/nikithpadmanabhuni
 - 📧 Email: hjkg67773@gmail.com
 
@@ -20,3 +20,7 @@
 - Billing System — https://billing-system-three-chi.vercel.app/
 - SHOP — https://shop-xi-pink.vercel.app/
 - Alex AI — https://alex-ai-0gxa.onrender.com/
+- StudyLens — https://study-lens-nikith.vercel.app/
+- All Free Things — https://all-free-things-nikith.vercel.app/
+- 10K+ AI Models — https://modelmitra.pages.dev/
+- RepoMitra — https://repomitra.pages.dev/
