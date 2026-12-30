@@ -17,7 +17,7 @@ I'm **Nikith Padmanabhuni**, a web and app developer who builds complete, produc
 - **[StudyLens](https://study-lens-nikith.vercel.app/)** — free all-in-one study app: camera OCR, spaced-repetition flashcards, quiz generator, planner, focus timer ([source](https://github.com/nikithpadmanabhuni/studylens))
 - **[All Free Things](https://all-free-things-nikith.vercel.app/)** — 156 tested free links — free courses, free AI websites, student offers, daily updates ([source](https://github.com/nikithpadmanabhuni/all-free-things))
 
-- **[10K+ AI Models](https://modelmitra.pages.dev/)** — one search bar for 12,890 AI models: unlimited on-device/offline AI, honest daily limits, live mapping ([source](https://github.com/nikithpadmanabhuni/modelmitra))
+- **[10K+ AI Models](https://10k-ai-models.pages.dev/)** — one search bar for 12,890 AI models: unlimited on-device/offline AI, honest daily limits, live mapping ([source](https://github.com/nikithpadmanabhuni/modelmitra))
 - **[RepoMitra](https://repomitra.pages.dev/)** — GitHub repo health score with grade, OpenSSF security, bus factor and fix plan ([source](https://github.com/nikithpadmanabhuni/repomitra))
 
 ## 🔗 All My Profiles

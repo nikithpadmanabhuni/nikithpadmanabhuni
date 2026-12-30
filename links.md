@@ -22,5 +22,5 @@
 - Alex AI — https://alex-ai-0gxa.onrender.com/
 - StudyLens — https://study-lens-nikith.vercel.app/
 - All Free Things — https://all-free-things-nikith.vercel.app/
-- 10K+ AI Models — https://modelmitra.pages.dev/
+- 10K+ AI Models — https://10k-ai-models.pages.dev/
 - RepoMitra — https://repomitra.pages.dev/
