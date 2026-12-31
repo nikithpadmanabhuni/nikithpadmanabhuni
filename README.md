@@ -15,10 +15,10 @@ I'm **Nikith Padmanabhuni**, a web and app developer who builds complete, produc
 - **[SHOP](https://shop-xi-pink.vercel.app/)** — retail billing & management system (POS, GST receipts, inventory)
 - **[Alex AI](https://alex-ai-0gxa.onrender.com/)** — JARVIS-style personal AI assistant with voice, memory and live web search
 - **[StudyLens](https://study-lens-nikith.vercel.app/)** — free all-in-one study app: camera OCR, spaced-repetition flashcards, quiz generator, planner, focus timer ([source](https://github.com/nikithpadmanabhuni/studylens))
-- **[All Free Things](https://all-free-things-nikith.vercel.app/)** — 156 tested free links — free courses, free AI websites, student offers, daily updates ([source](https://github.com/nikithpadmanabhuni/all-free-things))
+- **[All Free Things](https://all-free-things-nikith.vercel.app/)** — 169 tested free links — free courses, free AI websites, student offers, daily updates ([source](https://github.com/nikithpadmanabhuni/all-free-things))
 
-- **[10K+ AI Models](https://10k-ai-models.pages.dev/)** — one search bar for 12,890 AI models: unlimited on-device/offline AI, honest daily limits, live mapping ([source](https://github.com/nikithpadmanabhuni/modelmitra))
-- **[RepoMitra](https://repomitra.pages.dev/)** — GitHub repo health score with grade, OpenSSF security, bus factor and fix plan ([source](https://github.com/nikithpadmanabhuni/repomitra))
+- **[10K+ AI Models](https://10k-ai-models.pages.dev/)** — one search bar for 12,935 AI models, laptop-only website, no Install app, 7 offline models: unlimited on-device/offline AI, honest daily limits, live mapping ([source](https://github.com/nikithpadmanabhuni/modelmitra))
+- **[RepoMitra](https://repomitra.pages.dev/)** — v0.11.0, installable phone app, unlimited usage, GitHub repo health score with grade, OpenSSF security, bus factor and fix plan ([source](https://github.com/nikithpadmanabhuni/repomitra))
 
 ## 🔗 All My Profiles
 
