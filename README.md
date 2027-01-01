@@ -41,3 +41,5 @@ HTML · CSS · JavaScript · TypeScript · SvelteKit · Next.js · Tailwind CSS 
 
 ---
 *Connect with Nikith Padmanabhuni: [LinkedIn](https://www.linkedin.com/in/nikith-padmanabhuni-a3137b312/) · [Facebook](https://www.facebook.com/profile.php?id=61597209383918) · [Portfolio](https://nikithpadmanabhuni.vercel.app/) · hjkg67773@gmail.com*
+
+NASA Adopt a Pixel souvenir certificate — pixel 02122710 (Jan 2027), souvenir keepsake, not counted in the 15 certifications. Portfolio: https://nikithpadmanabhuni.vercel.app/#certificates
