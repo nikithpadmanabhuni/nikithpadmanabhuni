@@ -8,7 +8,6 @@
 - 💼 LinkedIn: https://www.linkedin.com/in/nikith-padmanabhuni-a3137b312/
 - 📘 Facebook: https://www.facebook.com/profile.php?id=61597209383918
 - 🐙 GitHub: https://github.com/nikithpadmanabhuni
-- ▶️ YouTube (MinuteMind AI — Daily AI Shorts): https://www.youtube.com/@MinuteMindAIDaily
 - 📸 Instagram: https://www.instagram.com/call_me_nikki_001/ (@call_me_nikki_001)
 - 📧 Email: hjkg67773@gmail.com
 
